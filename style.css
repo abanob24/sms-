@@ -1,0 +1,80 @@
+ :root {
+      --hangar-midnight: #07111E;
+      --cockpit-slate: #0F1E33;
+      --aviation-cobalt: #0B5FFF;
+      --aviation-cobalt-hover: #0047CC;
+      --sky-telemetry: #0EA5E9;
+      --canvas-bg: #F1F5F9;
+    }
+    body {
+      font-family: 'Inter', 'IBM Plex Sans Arabic', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--canvas-bg);
+      color: #0F172A;
+    }
+    h1, h2, h3, h4, .font-display {
+      font-family: 'Plus Jakarta Sans', 'IBM Plex Sans Arabic', 'Inter', sans-serif;
+    }
+    html[dir="rtl"] body,
+    html[dir="rtl"] h1,
+    html[dir="rtl"] h2,
+    html[dir="rtl"] h3,
+    html[dir="rtl"] h4 {
+      font-family: 'IBM Plex Sans Arabic', 'Plus Jakarta Sans', sans-serif;
+    }
+    .font-mono-code {
+      font-family: 'JetBrains Mono', monospace;
+    }
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+    .nav-item {
+      transition: background-color 0.18s ease, color 0.18s ease, transform 0.15s ease;
+    }
+    .nav-item.active {
+      background: linear-gradient(90deg, rgba(11, 95, 255, 0.22) 0%, rgba(14, 165, 233, 0.06) 100%);
+      color: #FFFFFF;
+      border-left: 3px solid #38BDF8;
+    }
+    html[dir="rtl"] .nav-item.active {
+      background: linear-gradient(270deg, rgba(11, 95, 255, 0.22) 0%, rgba(14, 165, 233, 0.06) 100%);
+      border-left: none;
+      border-right: 3px solid #38BDF8;
+    }
+    .card-elevated {
+      transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+    .card-elevated:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.08), 0 4px 10px -6px rgba(15, 23, 42, 0.04);
+      border-color: #CBD5E1;
+    }
+    .view-fade {
+      animation: fadeSlideIn 0.22s ease-out;
+    }
+    @keyframes fadeSlideIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .matrix-cell {
+      transition: transform 0.14s ease, box-shadow 0.14s ease;
+    }
+    .matrix-cell:hover {
+      transform: scale(1.04);
+      box-shadow: 0 6px 14px rgba(15, 23, 42, 0.18);
+      z-index: 10;
+    }
+    .matrix-cell.selected {
+      outline: 3px solid #07111E;
+      outline-offset: -3px;
+    }
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #E2E8F0;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #94A3B8;
+      border-radius: 3px;
+    }
